@@ -7,6 +7,15 @@
 	"items": [
 		
 			{
+				"id": "http://remarksman.micro.blog/2026/12/02/wordle.html",
+				
+				"content_html": "<p>Wordle 1,992 3/6*<br/><br/>⬛⬛⬛🟨⬛<br/>🟩🟩⬛⬛🟩<br/>🟩🟩🟩🟩🟩</p>\n",
+				"content_text": "Wordle 1,992 3/6*<br/><br/>⬛⬛⬛🟨⬛<br/>🟩🟩⬛⬛🟩<br/>🟩🟩🟩🟩🟩\n",
+				"date_published": "2026-12-02T05:59:55-08:00",
+				"url": "https://micro.insidelinemc.com/2026/12/02/wordle.html",
+				"tags": ["Wordle"]
+			},
+			{
 				"id": "http://remarksman.micro.blog/2026/12/01/wordle.html",
 				
 				"content_html": "<p>Wordle 1,991 5/6*<br/><br/>⬛⬛⬛🟨⬛<br/>🟩⬛⬛⬛🟩<br/>🟩⬛🟨⬛🟩<br/>🟩🟩⬛⬛🟩<br/>🟩🟩🟩🟩🟩</p>\n",
